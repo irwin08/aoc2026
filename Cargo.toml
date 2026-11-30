@@ -1,0 +1,18 @@
+[workspace]
+members = ["aoc-lib", "new-day", "day[0-9][0-9]"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+aoc-lib = { path = "aoc-lib" }
+anyhow = "1"
+itertools = "0.15"
+
+# Optimise, but keep debug info and overflow checks so `--release` still
+# panics on integer overflow rather than giving a silently wrong answer.
+[profile.release]
+debug = true
+overflow-checks = true

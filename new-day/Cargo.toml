@@ -1,0 +1,8 @@
+[package]
+name = "new-day"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aoc-lib = { workspace = true }
+anyhow = { workspace = true }

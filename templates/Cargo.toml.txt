@@ -1,0 +1,9 @@
+[package]
+name = "{{name}}"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+aoc-lib = { workspace = true }
+anyhow = { workspace = true }
+itertools = { workspace = true }
