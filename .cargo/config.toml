@@ -1,2 +1,4 @@
 [alias]
 new-day = "run --quiet --package new-day --"
+[build]
+target = "x86_64-pc-windows-gnu"
