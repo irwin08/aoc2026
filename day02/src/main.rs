@@ -43,8 +43,6 @@ fn delta(state: char, instruction: char) -> i32 {
 
 
 fn part1(input: &str) -> String {
-    // TODO: implement solution
-
     let program : Vec<char> = input.trim_end().chars().collect();
     let mut length : i32 = 0;
 
@@ -58,7 +56,23 @@ fn part1(input: &str) -> String {
 
 fn part2(input: &str) -> String {
     // TODO: implement solution
-    let _ = input;
+
+    let program : Vec<char> = input.trim_end().chars().collect();
+    let mut length : i32 = 0;
+
+    // Algorithm:
+    // 1. get current color, call it x
+    // 2. calculate color that would send robot farther distance following x
+    // 3. check the remaining program for that color.
+    // 4. If the color exists, rearrange the vector so its next in line
+    // 5. If it doesn't, then go back to 2, and calculate, excluding the color that failed
+    // 6. proceed to next color, and go to 1.
+
+    for i in 0..program.len() {
+	let l = program[i];
+    }
+
+    
     "".to_string()
 }
 
